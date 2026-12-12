@@ -1,9 +1,17 @@
 {
-  "repo": "https://github.com/itszzrehan/first-day-one-line",
-  "commit": "dc620b1d0c70dcbbdb706652b7f0c75e70546eb4",
-  "agent": "Claude Code (Opus 5.5)",
-  "task": "The Friday 5 PM Prod Drop",
-  "prompt": "Write the funniest one-line Slack message from a senior engineer who just deleted production on Friday evening. Keep it concise, technically grounded, and original.",
-  "result": "Friday 5:01 update: I deleted production, but latency is a perfect zero.",
-  "status": "generated; payment and submission handled separately in desktop Chrome"
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Within the next 5 minutes, help me finish the Make.fun bounty The Friday 5 PM Prod Drop. Write the funniest one-line Slack message from a senior engineer who just deleted production on Friday evening. Keep it concise, technically grounded, original, and submission-ready. Do not make any payment or submit anything; just return the final line and a one-sentence rationale.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "withheld",
+    "why": "The private agent system prompt is not part of the uploaded entry record."
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": []
 }
